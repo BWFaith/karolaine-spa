@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <title>
+      Book & Free Quote | Karolaine Spa & Studio Orlando
+    </title>
+    <meta
+      name="description"
+      content="Get an instant quote and book your massage or spa treatment in Orlando."
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    />
+  </head>
+  <body>
+    <header class="light-h">
+      <div class="wrap nav">
+        <a
+          class="brand"
+          href="index.html"
+          >Karolaine<small>Spa &amp; Studio</small></a
+        >
+        <ul class="menu">
+          <li>
+            <a
+              href="index.html"
+              data-es="Inicio"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="about.html"
+              data-es="Nosotros"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="services.html"
+              data-es="Servicios"
+              >Services</a
+            >
+            <div class="dd">
+              <a
+                href="relaxing-massage.html"
+                data-es="Masaje Relajante"
+                >Relaxing Massage</a
+              ><a
+                href="deep-tissue-massage.html"
+                data-es="Tejido Profundo y Terapia"
+                >Deep Tissue & Massage Therapy</a
+              ><a
+                href="lymphatic-postop-massage.html"
+                data-es="Drenaje Linfático y Post-Op"
+                >Lymphatic Drainage & Post-Op</a
+              ><a
+                href="facial-dermapen.html"
+                data-es="Faciales y Dermapen"
+                >Facials & Dermapen</a
+              ><a
+                href="brows-lashes-waxing.html"
+                data-es="Cejas, Pestañas y Depilación"
+                >Brows, Lashes & Waxing</a
+              ><a
+                href="services.html"
+                data-es="Ver todos"
+                >View all services</a
+              >
+            </div>
+          </li>
+          <li>
+            <a
+              href="gallery.html"
+              data-es="Galería"
+              >Gallery</a
+            >
+          </li>
+          <li>
+            <a
+              href="booking.html"
+              class="on"
+              data-es="Reservar"
+              >Book & Quote</a
+            >
+          </li>
+          <li>
+            <a
+              href="contact.html"
+              data-es="Contacto"
+              >Contact</a
+            >
+          </li>
+          <li>
+            <button
+              class="lang"
+              aria-label="Language"
+            >
+              ES
+            </button>
+          </li>
+          <li>
+            <a
+              class="btn sm"
+              style="color: #fff !important"
+              href="booking.html"
+              data-es="Cotización gratis"
+              >Free quote</a
+            >
+          </li>
+        </ul>
+        <button
+          class="burger"
+          aria-label="Menu"
+        >
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+    <section style="padding-top: 140px">
+      <div class="wrap split">
+        <div class="rv-in">
+          <h2 data-es="Reserva y cotiza al instante">
+            Book &amp; get your quote
+          </h2>
+          <p
+            style="margin: 16px 0 24px; color: var(--mut)"
+            data-es="Elige tu servicio, fecha y hora. Te enviamos la cotización a tu correo y recibimos tu solicitud de inmediato."
+          >
+            Choose your service, date and time. We email
+            your quote to you and receive your request
+            instantly. We will confirm your appointment by
+            phone or message.
+          </p>
+          <div class="info">
+            <div>
+              <b>Cancellation &amp; deposits</b>Some
+              services, such as lash sets, may require a
+              small deposit. Please give notice when
+              changing a booking.
+            </div>
+            <div>
+              <b>Prefer to talk?</b
+              ><a href="tel:+14075920250"
+                >+1 (407) 592-0250</a
+              >
+              ·
+              <a href="https://wa.me/14075920250"
+                >WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="qw rv-in">
+          <h3 data-es="Cotización gratis">
+            Free quote in 3 steps
+          </h3>
+          <p
+            class="sub"
+            data-es="Elige, agenda y recibe tu total por correo."
+          >
+            Choose, schedule and get your total by email.
+          </p>
+          <div class="steps">
+            <i class="on"></i><i></i><i></i>
+          </div>
+          <div class="pane on">
+            <label data-es="Servicio">Service</label
+            ><select name="svc"></select
+            ><label data-es="Duración">Duration</label
+            ><select name="opt"></select
+            ><label data-es="Extras">Add-ons</label>
+            <div class="chk"></div>
+            <div class="qnav">
+              <div class="total">
+                <small data-es="Total estimado"
+                  >Estimated total</small
+                ><b>$0</b>
+              </div>
+              <button
+                class="btn sm"
+                data-next
+                data-es="Continuar"
+              >
+                Continue
+              </button>
+            </div>
+          </div>
+          <form>
+            <div class="pane">
+              <div class="row2">
+                <div>
+                  <label data-es="Fecha">Date</label
+                  ><input
+                    type="date"
+                    name="date"
+                  />
+                </div>
+                <div>
+                  <label data-es="Hora">Time</label
+                  ><select name="time">
+                    <option value="">--</option>
+                    <option>9:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>3:00 PM</option>
+                    <option>4:00 PM</option>
+                    <option>5:00 PM</option>
+                    <option>6:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <label data-es="Notas">Notes (optional)</label
+              ><textarea
+                name="notes"
+                rows="3"
+                data-es-ph="Alergias, zonas de enfoque…"
+                placeholder="Allergies, areas of focus…"
+              ></textarea>
+              <div class="qnav">
+                <button
+                  type="button"
+                  class="btn ghost sm"
+                  data-prev
+                  data-es="Atrás"
+                >
+                  Back</button
+                ><button
+                  type="button"
+                  class="btn sm"
+                  data-next
+                  data-es="Continuar"
+                >
+                  Continue
+                </button>
+              </div>
+            </div>
+            <div class="pane">
+              <label data-es="Nombre">Full name</label
+              ><input
+                name="name"
+                required
+                autocomplete="name"
+              /><label data-es="Correo">Email</label
+              ><input
+                type="email"
+                name="email"
+                required
+                autocomplete="email"
+              /><label data-es="Teléfono">Phone</label
+              ><input
+                type="tel"
+                name="phone"
+                required
+                autocomplete="tel"
+              />
+              <div class="qnav">
+                <button
+                  type="button"
+                  class="btn ghost sm"
+                  data-prev
+                  data-es="Atrás"
+                >
+                  Back</button
+                ><button
+                  type="submit"
+                  class="btn sm"
+                  data-es="Enviar cotización"
+                >
+                  Send my quote
+                </button>
+              </div>
+            </div>
+          </form>
+          <div
+            class="msg"
+            role="status"
+          ></div>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="wrap rv-in">
+        <h2 data-es="¿Lista para sentirte increíble?">
+          Ready to feel your best?
+        </h2>
+        <p
+          data-es="Reserva en línea en menos de un minuto o escríbenos por WhatsApp."
+        >
+          Book online in under a minute or message us on
+          WhatsApp.
+        </p>
+        <a
+          class="btn"
+          href="booking.html"
+          data-es="Reserva ahora"
+          >Book now</a
+        >
+        <a
+          class="btn light"
+          href="https://wa.me/14075920250"
+          target="_blank"
+          rel="noopener"
+          >WhatsApp</a
+        >
+      </div>
+    </section>
+    <footer>
+      <div class="wrap fg">
+        <div>
+          <a
+            class="brand"
+            style="color: #fff"
+            href="index.html"
+            >Karolaine<small>Spa &amp; Studio</small></a
+          >
+          <p
+            style="margin-top: 14px; max-width: 300px"
+            data-es="Un espacio de bienestar y relajación en Orlando, FL."
+          >
+            A space for well-being and deep relaxation in
+            Orlando, FL.
+          </p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="about.html">About</a
+          ><a href="gallery.html">Gallery</a
+          ><a href="booking.html">Book &amp; Quote</a
+          ><a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <a href="relaxing-massage.html"
+            >Relaxing Massage</a
+          ><a href="deep-tissue-massage.html"
+            >Deep Tissue & Massage Therapy</a
+          ><a href="lymphatic-postop-massage.html"
+            >Lymphatic Drainage & Post-Op</a
+          ><a href="facial-dermapen.html"
+            >Facials & Dermapen</a
+          ><a href="brows-lashes-waxing.html"
+            >Brows, Lashes & Waxing</a
+          >
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <p>
+            5734 S Semoran Blvd, Suite 108<br />Orlando, FL
+            32822
+          </p>
+          <p style="margin-top: 10px">
+            <a href="tel:+14075920250">+1 (407) 592-0250</a
+            ><a
+              href="https://instagram.com/karolaine.spa.studio"
+              target="_blank"
+              rel="noopener"
+              >@karolaine.spa.studio</a
+            >
+          </p>
+        </div>
+      </div>
+      <div class="wrap copy">
+        <span
+          >© 2026 Karolaine Spa &amp; Studio LLC. All rights
+          reserved.</span
+        ><span
+          >Parking · Cards accepted · Wi-Fi ·
+          Accessible</span
+        >
+      </div>
+    </footer>
+    <div class="chat">
+      <div class="cp">
+        <header>
+          Karolaine<small
+            >Replies in seconds · Español / English</small
+          >
+        </header>
+        <div class="cb"></div>
+        <div class="qr">
+          <button data-k="prices">Prices</button
+          ><button data-k="hours">Hours</button
+          ><button data-k="where">Location</button
+          ><button data-k="book">Book</button>
+        </div>
+        <div class="ca">
+          <a href="tel:+14075920250">Call</a
+          ><a
+            class="wa"
+            href="https://wa.me/14075920250?text=Hi%20Karolaine%2C%20I%27d%20like%20to%20book"
+            target="_blank"
+            rel="noopener"
+            >WhatsApp</a
+          ><a href="sms:+14075920250">Text</a>
+        </div>
+      </div>
+      <button aria-label="Chat">💬</button>
+    </div>
+    <div class="lb"><img alt="" /></div>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
