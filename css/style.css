@@ -122,7 +122,7 @@ header {
 }
 header.solid {
   background: rgba(250, 245, 239, 0.94);
-  backdrop-filter: blur(12px);
+
   box-shadow: 0 6px 30px -18px #000;
   padding: 8px 0;
 }
